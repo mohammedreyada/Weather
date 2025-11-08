@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="./css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./css/staly.css">
+</head>
+<body>
+
+  <!-- 🔹 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-3">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="#">
+        <i class="fa-solid fa-cloud-sun me-2 text-info"></i> Weather
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Links -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Live Cameras</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Photos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🔹 Main Content -->
+  <section id="find">
+    <div class="container py-5">
+    <!-- Search -->
+      <div class="subscribe-box d-flex justify-content-center mb-5">
+  <input id="searchInput" type="text" placeholder="Find your location...">
+  <button id="searchBtn">Find</button>
+</div>
+
+
+    <!-- Weather Cards -->
+    <div class="row text-center text-light g-4" id="weatherContainer">
+        
+      <!-- Today -->
+      <div class="col-md-4">
+        <div class="weather-box p-4 rounded-4">
+          <h5 class="mb-3">Friday <span class="small-temp">7 November</span></h5>
+          <h3>Cairo</h3>
+          <div class="big-temp">21.4°C</div>
+          <div class="icon my-3">
+            <i class="fas fa-cloud fa-3x"></i>
+          </div>
+          <p>Mist</p>
+          <div class="d-flex justify-content-center gap-3 small-temp mt-3">
+            <span><i class="fas fa-tint"></i> 20%</span>
+            <span><i class="fas fa-wind"></i> 18 km/h</span>
+            <span><i class="fas fa-compass"></i> East</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Saturday -->
+      <div class="col-md-4">
+        <div class="weather-box p-4 rounded-4">
+          <h5 class="mb-3">Saturday</h5>
+          <div class="icon my-3"><i class="fas fa-sun fa-3x text-warning"></i></div>
+          <div class="big-temp">28.3°C</div>
+          <div class="small-temp">19.8°</div>
+          <p>Sunny</p>
+        </div>
+      </div>
+
+      <!-- Sunday -->
+      <div class="col-md-4">
+        <div class="weather-box p-4 rounded-4">
+          <h5 class="mb-3">Sunday</h5>
+          <div class="icon my-3"><i class="fas fa-sun fa-3x text-warning"></i></div>
+          <div class="big-temp">28.6°C</div>
+          <div class="small-temp">19.1°</div>
+          <p>Sunny</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  </section>
+  
+  </div>
+<footer>
+    <div class="container text-center">
+        <!-- Subscribe Box -->
+        <div class="subscribe-box">
+            <input type="text" placeholder="Enter your email to subscribe...">
+            <button>Subscribe</button>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons d-flex justify-content-center mt-4">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-google-plus-g"></i>
+            <i class="fab fa-pinterest-p"></i>
+        </div>
+
+        <!-- Copyright -->
+        <div class="copyright">
+            Copyright 2024 Company name. Designed by You. All rights reserved.
+        </div>
+    </div>
+</footer>
+  <!-- Bootstrap JS -->
+  <script src="./js/main.js"></script>
+</body>
+</html>
